@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "server", "server\server.csproj", "{71E81A78-FC46-4B4E-975F-7B2B0E91067C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "client", "client\client.csproj", "{7D01527F-528E-4E8A-AE1B-6F750EA779EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{71E81A78-FC46-4B4E-975F-7B2B0E91067C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71E81A78-FC46-4B4E-975F-7B2B0E91067C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71E81A78-FC46-4B4E-975F-7B2B0E91067C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71E81A78-FC46-4B4E-975F-7B2B0E91067C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D01527F-528E-4E8A-AE1B-6F750EA779EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D01527F-528E-4E8A-AE1B-6F750EA779EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D01527F-528E-4E8A-AE1B-6F750EA779EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D01527F-528E-4E8A-AE1B-6F750EA779EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

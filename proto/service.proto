@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option csharp_namespace = "servicerpc"; // 產生之 C# 類別的命名空間
+
+package greet;
+
+// 定義服務
+service Member {
+  rpc GetUserInfo (GetUserInfoRequest) returns (GetUserInfoResponse);
+}
+
+
+message GetUserInfoRequest {
+  string name = 1;
+}
+
+message GetUserInfoResponse {
+  string message = 1;
+}
